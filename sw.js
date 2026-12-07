@@ -6,7 +6,7 @@ const SHELL_FILES = [
   './', 'index.html', 'css/app.css', 'js/app.js', 'js/map.js', 'js/card.js', 'js/trip.js',
   'vendor/maplibre-gl.js', 'vendor/maplibre-gl.css', 'vendor/pmtiles.js', 'vendor/basemaps.js',
   'tiles/areas.json', 'data/trip.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
-  'diary.html', 'diary/charmander.png', 'diary/eevee.png', 'fonts/caveat-latin-600-normal.woff2',
+  'diary.html', 'diary/charmander.png', 'diary/eevee.png', 'diary/chansey.png', 'diary/flag.png', 'diary/tv.png', 'diary/sun.png', 'diary/books.png', 'diary/hearts.png', 'fonts/caveat-latin-600-normal.woff2',
   'fonts/kaisei-decol-latin-700-normal.woff2', 'fonts/zen-kaku-gothic-new-latin-400-normal.woff2', 'fonts/zen-kaku-gothic-new-latin-700-normal.woff2',
 ];
 
