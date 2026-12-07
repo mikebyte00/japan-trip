@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "diary.html"
+        ],
+        "createdAt": "2026-12-07T19:11:24.578Z",
+        "reason": "Claude: the sketch drop-shadow uses the neutral --shadow token (black in dark mode), not a chromatic glow"
+      }
+    ]
+  }
+}
