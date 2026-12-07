@@ -50,6 +50,11 @@ typography:
     fontSize: "13px"
     fontWeight: 700
     letterSpacing: "0.02em"
+  hand:
+    fontFamily: "Caveat, cursive"
+    fontSize: "clamp(34px, 9vw, 42px)"
+    fontWeight: 600
+    lineHeight: 1
   control:
     fontFamily: "Zen Kaku Gothic New, Noto Sans JP, system-ui, sans-serif"
     fontSize: "14px"
@@ -174,6 +179,8 @@ Dark mode values live in the sidecar's `colorMeta.<token>.dark`. Shadows use one
 - **Body Small** (400, 15px): the timeline and meals grids. Timeline times are 700 and kaki.
 - **Control** (700, 14px, tabular): the day chip and the prev/next buttons. Note flags use 14px at 400.
 - **Label** (700, 13px, 0.02em, label indigo): section headings in the expanded card (Sleep, The day, Meals, Notes). The inline "Sleep"/"Flight" field label uses 13px at 400 in Soft Ink.
+
+- **Hand** (Caveat 600, 34–42px): the diary page only (`diary.html`), for its title and the "Day N" headings, each in the pen colour the entry was written in (at least 4.5:1 on Kinari). The diary sits on ruled cotton with a persimmon margin line, and the travellers' own sketches float beside the entries.
 
 ### Named Rules
 **The One Serif Rule.** Kaisei Decol sets the day title and nothing else.

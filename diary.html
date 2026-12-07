@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Japan Diary</title>
+<meta name="theme-color" content="#1d3557">
+<script>
+  // Same theme choice as the map (shared localStorage key).
+  let t; try { t = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<link rel="preload" href="fonts/caveat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  /* A ruled notebook on undyed cotton. Each day keeps the pen colour it was written in. */
+  @font-face { font-family: "Caveat"; src: url(fonts/caveat-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+  :root { --line: 28px; --hand: "Caveat", cursive; }
+  html, body { height: auto; }
+  body { background: var(--kinari-2); overscroll-behavior: auto; }
+  .page {
+    max-width: 720px; margin: 0 auto; min-height: 100vh;
+    padding: calc(var(--line) + env(safe-area-inset-top)) 18px calc(var(--line) * 2) 40px;
+    background:
+      linear-gradient(to right, transparent 27px, color-mix(in oklab, var(--kaki) 45%, transparent) 27px 29px, transparent 29px),
+      repeating-linear-gradient(to bottom, transparent 0 calc(var(--line) - 1px), var(--rule) calc(var(--line) - 1px) var(--line)) 0 calc(5px + env(safe-area-inset-top)),
+      var(--kinari);
+    background-attachment: local;
+    box-shadow: 0 0 30px rgb(var(--shadow) / .12);
+  }
+  .back { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 10px;
+    background: var(--ai); color: var(--on-ai); font-weight: 700; font-size: 14px; text-decoration: none; margin-bottom: 12px; }
+  header h1 { font: 600 clamp(44px, 12vw, 64px)/1 var(--hand); color: var(--ai); margin: 0; line-height: calc(var(--line) * 2); }
+  header p { margin: 0 0 calc(var(--line) * 2); line-height: var(--line); color: var(--ink-soft); }
+  article { position: relative; margin: 0 0 calc(var(--line) * 2); }
+  article h2 { font: 600 clamp(34px, 9vw, 42px)/1 var(--hand); color: var(--pen); margin: 0; line-height: calc(var(--line) * 2); }
+  article time { display: block; font-size: 13px; font-weight: 700; letter-spacing: .02em; color: var(--ink-soft); font-variant-numeric: tabular-nums; line-height: var(--line); margin: 0 0 var(--line); }
+  article p { margin: 0 0 var(--line); line-height: var(--line); font-size: 16px; }
+  .guess { color: var(--ink-soft); }
+  .missing { display: block; font-size: 14px; color: var(--ink-soft); border-left: 3px solid var(--pen); padding-left: 10px; margin-bottom: var(--line); line-height: var(--line); }
+  .sketch { float: right; width: min(42%, 220px); margin: 0 -6px 8px 12px; transform: rotate(var(--tilt)); filter: drop-shadow(0 3px 4px rgb(var(--shadow) / .18)); }
+  .sketch img { width: 100%; height: auto; display: block; }
+  .sketch figcaption { font: 600 20px/1 var(--hand); color: var(--ink-soft); text-align: center; margin-top: 2px; }
+  :root[data-theme="dark"] article h2 { color: color-mix(in oklab, var(--pen) 60%, white); }
+  @media (min-width: 760px) { body { padding: 24px 0; } .page { border-radius: 4px; padding-left: 56px; background-position: 16px 0, 0 0, 0 0; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <a class="back" href="./">← Trip map</a>
+  <header>
+    <h1>Japan Diary</h1>
+    <p>21 Oct – 3 Nov 2026, written along the way</p>
+  </header>
+
+  <article style="--pen:#6a6fa6">
+    <h2>Day 1 &amp; 2</h2>
+    <time datetime="2026-10-21">Wed 21 – Thu 22 Oct · Tokyo</time>
+    <p>Who day, what day? That was quite the flight! After anime guy was taking up too much room, I didn't sleep much at all. The next few days felt like a whirlwind as our body &amp; mind adjust to the new time zone.</p>
+    <p>First thing I want to write about is the incredible train chimes. Everything here sounds like Mario Kart, even the tracks play 8-bit music tunes.</p>
+    <p>Hotel was amazing with a really swish room, great shower and some light food &amp; cakes (which we stole for our room) &amp; unlimited sake!</p>
+    <p>Okachimachi &amp; Shinjuku &amp; Shibuya were as fun as expected. We did so much conquering, we were so tired the ground felt wavy. Got some lovely shopping bits and we finished off with Kura Sushi, which was a really fun experience.</p>
+    <p>I was left feeling like Tokyo deserved another day, which I was not expecting. Still, can't hang around, adventure awaits!!</p>
+  </article>
+
+  <article style="--pen:#c4363d">
+    <figure class="sketch" style="--tilt:4deg"><img src="diary/charmander.png" width="324" height="359" alt="Hand-drawn Charmander, waving, tail flame lit"><figcaption>Charmander</figcaption></figure>
+    <h2>Day 3</h2>
+    <time datetime="2026-10-23">Fri 23 Oct · Matsumoto</time>
+    <p>Pretty tired after a long train journey (and reasonably stressful coordination at the almighty Shinjuku station) to Matsumoto. We learned that having an unreserved seat sucks, so we were super motivated to go book all our travel ahead of time. Relieved this is all done.</p>
+    <p>Matsumoto is super beautiful and peaceful, a pretty large juxtaposition from the busy streets of Shin-Okachimachi ~ Shinjuku ~ Shibuya.</p>
+    <p>We've roamed around the streets and had a craft beer at the local beer brewery. I finally got some fried chicken from 7-Eleven!</p>
+    <p>Out for dinner tonight but will be home early, I expect. Jet lag is still pretty tough on us and poor Sophie is falling asleep with her eyes closed!</p>
+  </article>
+
+  <article style="--pen:#b83f66">
+    <h2>Day 4</h2>
+    <time datetime="2026-10-24">Sat 24 Oct · Matsumoto</time>
+    <p>A wonderful day of shopping (&amp; accidentally spending £100 on a bear spray), coffees, packing, castle, beer &amp; food. It really has felt like the first proper day of the trip, which is largely because we both slept well last night for the first time.</p>
+    <p>Matsumoto Castle was absolutely amazing. Such an interesting, rich culture and our first adventure into the ancient samurai age.</p>
+    <p>We started dinner in the public house but we both couldn't help but return back to our cute little Studio Ghibli-style inn (after Sophie managed to snag us a late table!). Food was exceptional and they are such wonderful people. We will always remember our time there.</p>
+    <p>Bags all packed for the Nakasendo trail tomorrow! Weather is not looking our friend, so not sure how much hiking we can do. We have a backup in place anyway, so it'll be amazing no matter what :)</p>
+    <p>Really looking forward to sending our luggage ahead via takkyubin. It'll be a relief to not have to worry about that for 5 days.</p>
+  </article>
+
+  <article style="--pen:#ad5410">
+    <h2>Day 5</h2>
+    <time datetime="2026-10-25">Sun 25 Oct · Narai to Kiso-Fukushima</time>
+    <p>Typhoon Chompi has saturated our Nakasendo plans with downpour, which means we've had to skip walking the Torii Pass. While this is a really sad change to the plan, we've still managed to have a really relaxing day. Takkyubin went fine and we had a really lovely coffee at Narai in a traditional inn.</p>
+    <p>Kiso was more normal-town, but we immediately found a cute place to eat and drink some sake. "Nice!" on our pick of sake. Katsu &amp; ramen were delicious.</p>
+    <p>After getting to our hotel, everything is well organised and I really enjoyed relaxing in the room and looking out over the mountains. Private onsen was really lovely.</p>
+    <p>Feeling nice &amp; relaxed, we went down for an amazing 7-course dinner where I proceeded to spill an entire bowl of miso soup over myself. Quite embarrassing, but I love how much it made Sophie laugh. Let's hope they dry out, as they are the only trousers I've got!</p>
+  </article>
+
+  <article style="--pen:#367a25">
+    <h2>Day 6</h2>
+    <time datetime="2026-10-26">Mon 26 Oct · Tsumago to Magome</time>
+    <p>How today went was really going to be anyone's guess. After a very interesting Japanese breakfast (read: really enjoyed, but making me miss my staples; not used to broth, noodles &amp; fish for breakfast) we set out to do the Kiso → Nagiso → Tsumago → Magome leg. It poured down, and after a wandering walk &amp; coffee at our favourite cafe ("Nice") we made our way to Nagiso + a very convenient connection to Tsumago.</p>
+    <p>Tsumago was so beautiful and a real step back in time. We did a very special museum tour to visit an original Edo house. Definitely could have spent longer there, but at the edge of the town we decided to press ahead to Magome via the mountain pass.</p>
+    <p>Certainly one of the wettest hikes we've ever done, but bear bells &amp; beautiful trails made it all worth it tenfold. After a much more challenging ascent than we both anticipated (and one slight deviation climbing over a fallen tree on a drainage path) we made it to Magome!</p>
+    <p>Very different experience again being in a Japanese hostel amongst a large collection of German hikers, but frankly, I'm pretty relaxed to be off my feet. Dinner was a nice bento collection of dishes, including horse meat, which was quite nice &amp; kinda just tasted like beef.</p>
+    <p>Looking forward to getting a proper look at Magome tomorrow and our last leg of the Nakasendo adventure.</p>
+  </article>
+
+  <article style="--pen:#3d5a40">
+    <h2>Day 7</h2>
+    <time datetime="2026-10-27">Tue 27 Oct · Magome to Nakatsugawa</time>
+    <p>Unsurprisingly, Magome was just as beautiful as I expected. Glorious sunshine facilitated views of beautiful rolling mountainscapes and sliding valleys through the town before the crowds arrived. We spent some time to navigate with fresh coffee &amp; big catch-ups over matcha float lattes, enjoying the scenery.</p>
+    <p>From there we exited the wonderful town and began our windy journey to Nakatsugawa. The long walk through the farming countryside was awesome. Stepping through slippery cobblestone paths and resting at the many rest places along the way, with views of the mountains. The journey even included a cute house-shop where we bought our first souvenir: a glass Christmas tree from the Studio Ghibli house.</p>
+    <p>After a rather long and hot walk to our hotel (via a cute but local cafe where we panicked, ordered fried food à la carte and got a lollipop for our troubles) we needed to drop our bags for a beer, and what better place than the crazy lady's bar for some cat-loving chitchat and some empress worship.</p>
+    <p>Dinner was destined to be simple. Paella was on the menu, and back to our hostel-ish split room for some sweet treats and an early night.</p>
+    <p>Checkpoint: Nara tomorrow for a recoup &amp; relax after time on the move, and our anniversary ♥</p>
+  </article>
+
+  <article style="--pen:#137a82">
+    <h2>Day 8</h2>
+    <time datetime="2026-10-28">Wed 28 Oct · Nakatsugawa to Nara</time>
+    <p>After a nice chilled morning and some eggs in Old Juku, we left Nakatsugawa for Nara. Quite a few trains to get there and not much time between meant enjoying Japan's countryside as we whizzed past. And whizz past we did, after riding our first Shinkansen bullet train! Really iconic to see it roll into the station.</p>
+    <p>After an early check-in, first port of call was to grab some yakisoba down the high street (small little place, was super yum). Swung into the pharmacy to pick up some tattoo covers, then onto our first traditional onsen experience! Much like a regular spa you might see in Europe, it was really relaxing to just take a long soak after so many days of travelling. Saddest part is having to separate from my beloved on our anniversary (but something's telling me she's going to be just fine in there).</p>
+    <p>After a lovely relaxing onsen &amp; laundry time, what better way to celebrate our 1-year anniversary than to eat 24 plates of sushi at Kura! After rolling home with a belly full of sake &amp; sushi (little octopus toy in hand), it's time to turn in for an early night. Deer time tomorrow! (I hope my feet are feeling up to it!)</p>
+  </article>
+
+  <article style="--pen:#33389a">
+    <h2>Day 9</h2>
+    <time datetime="2026-10-29">Thu 29 Oct · Nara</time>
+    <p>Wonderful day in the deer park feeding all the cheeky deer harassing us for crackers. Sophie had a very enjoyable time picking &amp; choosing which deer get what crackers. Tourists were absolutely everywhere, but I think we did well to avoid the crowds.</p>
+    <p>The hike intention remained unrealised as, by the time we got to the top of the park, we were both knackered. A nice excuse to make our way back to the hotel and have a nice long soak in the onsen. This hotel is really looking like a good pick after the banging breakfast &amp; onsen on offer!</p>
+    <p>Ended up having a humble Japanese hamburg meal overlooking the crossroads. We walked it off around the pond before a quick nightcap at the IPA pub.</p>
+    <p>We wandered back to get an early-ish night before Kyoto in the morning. But not before an intense battle on the claw arcade game to win my date a cute prize.</p>
+    <p>It's been a very relaxing and grounded day. I'd be surprised if we pick a day trip over this again on Saturday.</p>
+  </article>
+
+  <article style="--pen:#7a4f5c">
+    <figure class="sketch" style="--tilt:-3deg"><img src="diary/eevee.png" width="351" height="431" alt="Hand-drawn Eevee, sitting and smiling"><figcaption>Eevee</figcaption></figure>
+    <h2>Day 10</h2>
+    <time datetime="2026-10-30">Fri 30 Oct · Day trip to Kyoto</time>
+    <p>After a light shower turned into an all-day thunderstorm, our day trip to Kyoto involved walking around in the pouring rain. To avoid spending the whole day on buses, we decided that the famous pagoda was the main bit of touristy Japan we would do, and touristy it was! Even in the pouring rain, people are still walking around in their rented kimonos, which was kind of crazy. The pagoda was pretty epic to see, in all fairness.</p>
+    <p>After a quick stop for the most random shopping list from Mum, in the most random shop in Japan, we found a beautiful little lunch spot we had to queue 20 minutes for. Such nice food for such a reasonable price.</p>
+    <p>Afterwards we enjoyed a matcha latte in a cat cafe. It was pretty darn cute and has definitely made me miss the Chonk even more. Getting back super late, we obviously prioritised doing our daily onsen routine before heading out for an extremely late Indian, which was also absolutely delicious. So full, we had to walk it off around Gacha Town to watch all the grown-ass men try to win the weirdest stuff. I have absolutely no idea what's going on there.</p>
+    <p>So knackered, will be nice having a slow start tomorrow.</p>
+  </article>
+
+  <article style="--pen:#7d6573">
+    <h2>Day 11</h2>
+    <time datetime="2026-10-31">Sat 31 Oct · Nara</time>
+    <p>Considering we decided to keep today chill, it's been a super fun day around Nara. The tea ceremony was really nice and we managed to swing a private session. Super interesting to learn about and we really liked the teacher. She also said my tea pouring was perfect, which is a flex I never thought I'd have in the arsenal.</p>
+    <p>Skipping lunch (aka Lawson's fried chicken), we went and walked around the old town, where we picked up a ton of cute lacquerware to take home (forgetting we've already sent our luggage, lol). Of course, it's back to the onsen for a quick soak.</p>
+    <p>Early dinner was earmarked for the IPA pub, but the menu sucked, so we took a punt on an udon noodle place across the road. Holy shit, might have been the best meal we've had all trip. We literally watched him make the noodles by hand, then cook us a wagyu beef curry dish. Delicious. Quick drink at an underground bar, then we actually went back to the Mexican place for a ginger ale cocktail and a second dinner! When you can get crispy fried fish tacos for only a couple of quid, it's hard not to have two dinners.</p>
+    <p>A late-evening hunt for daifuku was fruitful, thanks to some deer poo souvenirs. Last on the agenda was a quick claw game to win my wife a nice trinket for the car. Totally forgot about the other arcade we went into today for the most intense game of pinball I've ever played in my life. It's honestly too weird to recap.</p>
+    <p>Really busy day, and a good reminder that standing still can actually open up a lot of opportunity for new things to roll with. Will be sad to leave Nara tomorrow, to be honest.</p>
+  </article>
+
+  <article style="--pen:#c4501c">
+    <h2>Day 12</h2>
+    <time datetime="2026-11-01">Sun 1 Nov · Shinkansen to Odawara</time>
+    <span class="missing">The left edge of this page was cut off in the screenshot. Grey words are best guesses at what's missing.</span>
+    <p><span class="guess">A slow</span> start to the morning: bags packed, nice breakfast, <span class="guess">but the</span> tranquillity was broken due to a faux pas with <span class="guess">the</span> train times, which left us with mere minutes to jump on the train. In <span class="guess">the rush,</span> Sophie forgot to pick up her fare ticket, and so the 15-minute <span class="guess">change</span> window was exclusively taken up by the ticket assistant scribbling <span class="guess">on some</span> paper. Turns out we got a manual ticket written up! Thank god <span class="guess">for the</span> credit receipt! We made our Shinkansen with seconds to spare, <span class="guess">which</span> meant no bento box in such times, but we make do. We did get a glimpse of the almighty Fuji on the way, which was pretty <span class="guess">special</span>.</p>
+    <p><span class="guess">After a</span> quick snack at BK, we still managed to fit in our castle <span class="guess">tour</span>, which was pretty good and full of interesting history. <span class="guess">We</span> might start watching Shōgun again.</p>
+    <p><span class="guess">We took</span> a punt on dinner at this tiny little Italian restaurant with a counter and just <span class="guess">a few sm</span>all tables. The place was really lovely, and although expensive, the atmosphere was <span class="guess">worth it</span>. We had a cute Japanese couple try to help us with the menu (even though we <span class="guess">could m</span>ake it fine). She was so concerned about us enjoying our time in Japan, which was <span class="guess">so tho</span>ughtful, so we bought them a drink to say thank you.</p>
+    <p><span class="guess">After</span> being gutted that we ran out of time in Nara to play for the giant <span class="guess">…</span> plushy, <span class="guess">Sophie</span> insisted we go find a claw machine to play. Lo and behold, <span class="guess">there was</span> the exact one she wanted. With a bit of skill &amp; finesse, I won that one for her <span class="guess">(and a</span>lso another one first try – 100 yen go!). <span class="guess">There were</span> some confusing slot machines, so we gifted all our tokens to some young couple <span class="guess">to make</span> their day.</p>
+    <p><span class="guess">Considering</span> we were travelling all of today, we certainly made the most <span class="guess">of our</span> day in Odawara.</p>
+  </article>
+
+  <article style="--pen:#5e4a44">
+    <h2>Day 13</h2>
+    <time datetime="2026-11-02">Mon 2 Nov · Hakone</time>
+    <p>We are back on the road! After arriving at a rather wet Hakone, we decided that forcing all the sightseeing would be long in the rain. We're also feeling so, so tired, as the trip is really catching up to us. In light of this situation, the day was spent with some craft IPA, sake and lots of matcha lattes in the rather nice cafe area of the hotel. After check-in, we hit our private onsen (which was too hot!) and down to dinner. I think another early night is on the cards. We've got it on good authority that the parade is still going on, so we will look forward to that tomorrow.</p>
+  </article>
+
+  <article style="--pen:#9a6673">
+    <h2>Day 14</h2>
+    <time datetime="2026-11-03">Tue 3 Nov · Hakone, and homeward</time>
+    <p>It's the final countdown! After waking up in Hakone to some sunshine, we skipped breakfast in favour of an early lunch, where we had some avocado &amp; toast and a beef curry pie. I've noticed our cravings for familiar foods are getting more profound the closer we get to the flight home.</p>
+    <p>We then took a long walk around to see some shrines and bumped into an old Japanese man with a Shiba Inu, who turns out to be a big fan of Sherlock Holmes &amp; also the English national anthem? Anyway, after a wonderful duet of singing "God Save Our Gracious King" with an absolute stranger, we caught the first part of the feudal lords' procession during the break. We headed back to the hotel &amp;, after some great deliberation, we decided to pick up our cases and leave. As much as we came to Hakone for the parade, the crowds and shutdown of the station really went against our ideal of getting a head start on the day to head home. We're tired, in all honesty.</p>
+    <p>It's been an incredible whirlwind of a trip, full of new places and exciting things, culture &amp; people (and also some slightly weird stuff too!). We've certainly had our fill. I know within a week of getting back I will be sorely missing our adventure here, but for the moment, I'm looking forward to the rest, routine and simple decisions.</p>
+    <p>This truly has been an adventure of a lifetime.</p>
+  </article>
+</main>
+</body>
+</html>
