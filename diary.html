@@ -44,29 +44,7 @@
   .sketch img { width: 100%; height: auto; display: block; }
   .sketch figcaption { font: 600 20px/1 var(--hand); color: var(--ink-soft); text-align: center; margin-top: 2px; }
   :root[data-theme="dark"] article h2 { color: color-mix(in oklab, var(--pen) 60%, white); }
-  /* Closing pages: the planning lists from the same notebook. */
-  .plans h2 { font: 600 clamp(34px, 9vw, 42px)/calc(var(--line) * 2) var(--hand); color: var(--ai); margin: 0; }
-  .plans > p { margin: 0 0 var(--line); line-height: var(--line); }
-  .flag { width: min(60%, 260px); height: auto; display: block; margin: 0 0 var(--line); transform: rotate(-2deg); filter: drop-shadow(0 3px 4px rgb(var(--shadow) / .18)); }
-  .list { margin: 0 0 calc(var(--line) * 2); }
-  .list h3 { font: 600 30px/calc(var(--line) * 2) var(--hand); color: var(--pen); margin: 0; display: flex; align-items: center; gap: 10px; }
-  .list h3 img { height: 40px; width: auto; }
-  .list ul { list-style: none; margin: 0; padding: 0; }
-  .list li { line-height: var(--line); }
-  .list li::before { content: "– "; color: var(--pen); }
-  .list .done::after { content: " ✓"; color: var(--pen); font-weight: 700; }
-  .list s { color: var(--ink-soft); }
-  .list .aside { font: 600 22px/var(--line) var(--hand); color: var(--pen); }
-  .list .sub { padding-left: 1.2em; }
-  .times { display: grid; grid-template-columns: auto 1fr auto; column-gap: 12px; font-variant-numeric: tabular-nums; }
-  .times > * { line-height: var(--line); }
-  .times .when { font-weight: 700; color: var(--ink-soft); font-size: 13px; letter-spacing: .02em; grid-column: 1 / -1; }
-  .times .t { font-weight: 700; }
-  .times .yen { text-align: right; color: var(--pen); font-weight: 700; }
-  .total { font: 600 34px/calc(var(--line) * 2) var(--hand); color: var(--pen); text-decoration: underline 2px; text-underline-offset: 6px; }
-  .hearts { float: right; width: 56px; height: auto; margin: 0 4px 0 12px; }
-  :root[data-theme="dark"] .list h3, :root[data-theme="dark"] .list .aside, :root[data-theme="dark"] .times .yen, :root[data-theme="dark"] .total { color: color-mix(in oklab, var(--pen) 55%, white); }
-  :root[data-theme="dark"] .plans h2 { color: var(--label); }
+  .flag { float: right; width: min(36%, 150px); height: auto; margin: 6px 0 0 12px; transform: rotate(3deg); filter: drop-shadow(0 3px 4px rgb(var(--shadow) / .18)); }
   @media (min-width: 760px) { body { padding: 24px 0; } .page { border-radius: 4px; padding-left: 56px; background-position: 16px 0, 0 0, 0 0; } }
 </style>
 </head>
@@ -74,6 +52,7 @@
 <main class="page">
   <a class="back" href="./">← Trip map</a>
   <header>
+    <img class="flag" src="diary/flag.png" width="275" height="159" alt="Hand-drawn Japanese flag">
     <h1>Japan Diary</h1>
     <p>21 Oct – 3 Nov 2026, written along the way</p>
   </header>
@@ -200,95 +179,7 @@
     <p>It's been an incredible whirlwind of a trip, full of new places and exciting things, culture &amp; people (and also some slightly weird stuff too!). We've certainly had our fill. I know within a week of getting back I will be sorely missing our adventure here, but for the moment, I'm looking forward to the rest, routine and simple decisions.</p>
     <p>This truly has been an adventure of a lifetime.</p>
   </article>
-  <section class="plans" aria-labelledby="plans">
-    <h2 id="plans">The planning pages</h2>
-    <img class="flag" src="diary/flag.png" width="276" height="159" alt="Hand-drawn Japanese flag">
-    <p>The lists from the same notebook, written before and during the trip.</p>
-
-    <div class="list" style="--pen:#3c7a3a">
-      <h3>JR travel time</h3>
-      <ul>
-        <li>Today = Friday</li>
-        <li>Saturday → send luggage to Nakatsugawa</li>
-        <li>Sunday → train to Nakasendo trail</li>
-        <li>Trail</li>
-        <li>27th: Nakatsugawa (1 day)</li>
-        <li class="sub">check in · laundry? · reach luggage · send luggage to Nara?</li>
-      </ul>
-      <div class="times">
-        <span class="when">♥ 28 Oct</span>
-        <span class="t">11:06</span><span>Leave Nakatsugawa, Shinano to Nagoya</span><span class="yen">¥1,200 ×2</span>
-        <span class="t">12:01</span><span>Arrive Nagoya</span><span></span>
-        <span class="t">12:16</span><span>Leave Nagoya, Nozomi to Kyoto</span><span></span>
-        <span class="t">12:50</span><span>Leave Kyoto</span><span class="yen">¥2,500 ×2</span>
-        <span class="t">13:04</span><span>Miyakoji Rapid</span><span></span>
-        <span class="t">13:52</span><span>Nara</span><span class="yen">¥4,840 ×2</span>
-        <span class="when">1 Nov</span>
-        <span class="t">11:07</span><span>Leave Nara</span><span></span>
-        <span class="t">11:55</span><span>Arrive Kyoto</span><span class="yen">¥1,200</span>
-        <span class="t">12:30</span><span>Leave Kyoto</span><span class="yen">¥7,700</span>
-        <span class="t">14:38</span><span>Arrive Odawara</span><span></span>
-        <span class="when">2 Nov</span>
-        <span class="t"></span><span>Hakone</span><span></span>
-        <span class="when">3 Nov</span>
-        <span class="t"></span><span>Hakone to Odawara</span><span></span>
-        <span class="t">11:04</span><span>Leave Odawara</span><span></span>
-        <span class="t">11:48</span><span>Arrive Yokohama</span><span class="yen">¥1,000</span>
-      </div>
-      <p class="total">40,000 yen</p>
-    </div>
-
-    <div class="list" style="--pen:#a8352f">
-      <h3>Nakasendo plan</h3>
-      <ul>
-        <li>Matsumoto → Narai: 7:42, 10:20</li>
-        <li>★ Narai → Yabuhara: Torii Pass (2–3 hr), 6 km – 3.5 km</li>
-        <li>Yabuhara → Kiso (15 min): 11:27, 13:23, 14:27</li>
-      </ul>
-    </div>
-
-    <div class="list" style="--pen:#a8352f">
-      <img class="hearts" src="diary/hearts.png" width="72" height="92" alt="">
-      <h3>Last to-do list <img src="diary/sun.png" width="49" height="58" alt=""></h3>
-      <ul>
-        <li>IC card</li>
-        <li>Check luggage size for train</li>
-        <li>Phone storage for recording</li>
-        <li>Download media for the plane</li>
-        <li><s>Book seats / advanced check-in</s></li>
-        <li>Chargers &amp; adapters</li>
-        <li>e-SIM</li>
-        <li><s>Pre-book terminal lounge</s> <span class="aside">decide when we get these</span></li>
-        <li class="done">Suica card</li>
-      </ul>
-    </div>
-
-    <div class="list" style="--pen:#16807a">
-      <h3>Media <img src="diary/tv.png" width="74" height="84" alt=""></h3>
-      <ul>
-        <li class="done">Rom-com</li>
-        <li class="done">Traitors</li>
-        <li class="done">Bake Off</li>
-        <li>Colin from Accounts</li>
-        <li class="done">Hell's Kitchen</li>
-        <li>Spider-Man</li>
-        <li>Bridesmaids</li>
-      </ul>
-    </div>
-
-    <div class="list" style="--pen:#3f5fb0">
-      <h3>Books <img src="diary/books.png" width="52" height="42" alt=""></h3>
-      <ul>
-        <li>Scion</li>
-        <li>Enemy of God</li>
-        <li>Dungeon Crawler Carl</li>
-        <li>Audiobooks offline</li>
-        <li>YouTube offline</li>
-      </ul>
-    </div>
-
-    <figure class="sketch" style="--tilt:-4deg; float:none; margin:0 auto"><img src="diary/chansey.png" width="397" height="384" alt="Hand-drawn Chansey holding an egg"><figcaption>Chansey</figcaption></figure>
-  </section>
+  <figure class="sketch" style="--tilt:-4deg; float:none; margin:0 auto"><img src="diary/chansey.png" width="397" height="384" alt="Hand-drawn Chansey holding an egg"><figcaption>Chansey</figcaption></figure>
 </main>
 </body>
 </html>
